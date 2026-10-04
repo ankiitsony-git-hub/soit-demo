@@ -50,3 +50,7 @@ soit-website-487119-b5732367550d.json
 completed-agent-works
 .playwright-mcp
 *.log
+
+# Event OAuth setup secrets
+.env.local.event-setup-tmp
+client_secret*.json

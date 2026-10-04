@@ -14,10 +14,7 @@ import SplashScreen from "@components/SplashScreen";
 import ChatWidget from "@components/faq/ChatWidget";
 import TourProvider from "@lib/tour/TourProvider";
 
-import { SpeedInsights } from "@vercel/speed-insights/next";
-import { Analytics } from "@vercel/analytics/next";
-
-import { GoogleAnalytics } from "@next/third-parties/google";
+import PublicTelemetry from "@/components/PublicTelemetry";
 import AxeProvider from "./AxeProvider";
 import AccessibilityWidget from "@/components/AccessibilityWidget";
 import { siteContact } from "@lib/siteContact";
@@ -380,13 +377,9 @@ export default function RootLayout({
         {/* Add padding to account for fixed header */}
         <main className="page-wrapper pt-20">{children}</main>
         <Footer />
-        <SpeedInsights />
-        <Analytics />
+        <PublicTelemetry />
         <ChatWidget />
         <AccessibilityWidget /> {/* Accessibility Widget */}
-        {process.env.NEXT_PUBLIC_GA_ID ? (
-          <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />
-        ) : null}
       </body>
     </html>
   );
