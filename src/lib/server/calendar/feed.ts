@@ -1,7 +1,7 @@
 import { cacheLife } from "next/cache";
-import { requiredSetting } from "../events/config.server";
-import { readPublishedEvents } from "./sheets.server";
-import type { CalendarEvent } from "./events";
+import { requiredSetting } from "../events/config";
+import { readPublishedEvents } from "./sheets";
+import type { CalendarEvent } from "@/lib/calendar/events";
 
 export const CALENDAR_CACHE_TTL_SECONDS = 60;
 export const CALENDAR_RETRY_SECONDS = 30;

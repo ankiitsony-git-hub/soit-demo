@@ -1,4 +1,4 @@
-import { WorkflowError, type EventConfig, type Reviewer } from "./types";
+import { WorkflowError, type EventConfig, type Reviewer } from "@/lib/events/types";
 
 export function requiredSetting(name: string): string {
   const value = process.env[name]?.trim();

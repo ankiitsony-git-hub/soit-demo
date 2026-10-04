@@ -1,8 +1,8 @@
-import { publishedEventHeaders, readPublishedEvents } from '../src/lib/calendar/sheets.server';
-import { publicCalendarConfig } from '../src/lib/calendar/feed.server';
-import { eventConfig } from '../src/lib/events/config.server';
-import { googleRequest, requestHeaders, auditHeaders } from '../src/lib/events/sheets.server';
-import { verifySmtpConnection } from '../src/lib/events/email.server';
+import { publishedEventHeaders, readPublishedEvents } from '../src/lib/server/calendar/sheets';
+import { publicCalendarConfig } from '../src/lib/server/calendar/feed';
+import { eventConfig } from '../src/lib/server/events/config';
+import { googleRequest, requestHeaders, auditHeaders } from '../src/lib/server/events/sheets';
+import { verifySmtpConnection } from '../src/lib/server/events/email';
 
 // Read-only readiness check: no emails, event requests or publications are created.
 try {

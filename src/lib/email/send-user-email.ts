@@ -1,5 +1,5 @@
 import nodemailer, { type SendMailOptions } from "nodemailer";
-import { smtpConfig, isMailbox } from "../events/config.server";
+import { smtpConfig, isMailbox } from "../server/events/config";
 import {
   buildUserResponseEmail,
   type UserEmailType,

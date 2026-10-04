@@ -1,6 +1,6 @@
 import { JWT } from "google-auth-library";
-import { serviceAccountConfig } from "./config.server";
-import { WorkflowError, type RequestRecord, type Transaction, type WorkflowStore } from "./types";
+import { serviceAccountConfig } from "./config";
+import { WorkflowError, type RequestRecord, type Transaction, type WorkflowStore } from "@/lib/events/types";
 
 export class GoogleServiceError extends Error {
   constructor(public status: number) { super("Google service request failed"); }
@@ -100,34 +100,33 @@ export class SheetStore implements WorkflowStore {
       const result = await run({
         get: async <V>(path: string) => {
           validate(path);
-          const raw = writes.get(path) ?? snapshot.entries.get(path)?.raw;
-          return raw ? JSON.parse(raw) as V : undefined;
+          const entry = snapshot.entries.get(path);
+          return entry ? JSON.parse(entry.raw) as V : undefined;
         },
-        set: (path, value) => {
+        set: (path: string, value: unknown) => {
           validate(path);
-          const raw = JSON.stringify(value);
-          if (raw.length > 45000) throw new WorkflowError(503, "Request history needs operator maintenance.");
-          writes.set(path, raw);
+          writes.set(path, JSON.stringify(value));
         },
       });
-      if (!writes.size) return result;
-      // Detect intervening edits. Sheets has no compare-and-swap: a race after
-      // this check remains possible across processes. Deploy one writer only.
-      const current = await this.read();
-      if (JSON.stringify([...current.entries]) !== JSON.stringify([...snapshot.entries])) {
-        throw new WorkflowError(409, "The request register changed. Please retry.");
-      }
+      if (writes.size === 0) return result;
       let nextRow = snapshot.nextRow;
-      const data = [...writes].map(([key, raw]) => {
-        const row = snapshot.entries.get(key)?.row ?? nextRow++;
-        if (row > 50000) throw new WorkflowError(503, "The request register needs maintenance.");
-        return { range: `State!A${row}:B${row}`, values: [[key, raw]] };
+      const data: { range: string; values: string[][] }[] = [];
+      for (const [path, serialized] of writes) {
+        const existing = snapshot.entries.get(path);
+        const row = existing ? existing.row : nextRow++;
+        data.push({ range: `State!A${row}:B${row}`, values: [[path, serialized]] });
+      }
+      await this.request(`https://sheets.googleapis.com/v4/spreadsheets/${this.sheet}/values:batchUpdate`, "POST", {
+        valueInputOption: "RAW",
+        data,
       });
-      await this.request(`https://sheets.googleapis.com/v4/spreadsheets/${this.sheet}/values:batchUpdate`, "POST", { valueInputOption: "RAW", data });
       return result;
     });
     queues.set(this.sheet, operation);
-    try { return await operation; }
-    finally { if (queues.get(this.sheet) === operation) queues.delete(this.sheet); }
+    try {
+      return await operation;
+    } finally {
+      if (queues.get(this.sheet) === operation) queues.delete(this.sheet);
+    }
   }
 }

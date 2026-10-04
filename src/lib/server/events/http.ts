@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import { WorkflowError } from "./types";
-import { readSession } from "./security.server";
+import { WorkflowError } from "@/lib/events/types";
+import { readSession } from "./security";
 
 export const privateHeaders = {
   "Cache-Control": "no-store",

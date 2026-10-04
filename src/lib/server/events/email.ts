@@ -1,6 +1,6 @@
 import nodemailer from "nodemailer";
-import { smtpConfig, isMailbox } from "./config.server";
-import type { EventRequest, Purpose, RequestRecord } from "./types";
+import { smtpConfig, isMailbox } from "./config";
+import type { EventRequest, Purpose, RequestRecord } from "@/lib/events/types";
 
 export function buildReviewEmail(input: {
   from: string;
@@ -28,6 +28,7 @@ export function buildReviewEmail(input: {
     ...(input.event.coordinatorPhone ? [`Coordinator contact number: ${input.event.coordinatorPhone}`] : []),
     `Start: ${input.event.start}`,
     `End: ${input.event.end}`,
+    `Location: ${input.event.location}`,
     ...(input.event.registrationUrl ? [`Registration URL: ${input.event.registrationUrl}`] : []),
     ...(input.event.documentUrl ? [`Supporting Document / Official Circular: ${input.event.documentUrl}`] : []),
     "", input.event.description, "",

@@ -10,7 +10,7 @@ import {
   type WorkflowOptions,
   type WorkflowStore,
 } from "./types";
-import { digest, equal, keyedDigest, opaqueToken, quotaEmail } from "./security.server";
+import { digest, equal, keyedDigest, opaqueToken, quotaEmail } from "../server/events/security";
 
 import {
   isDisposableEmail,

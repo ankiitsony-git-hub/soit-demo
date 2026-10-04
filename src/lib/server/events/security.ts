@@ -1,6 +1,6 @@
 import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { isIP } from "node:net";
-import { WorkflowError, type Purpose, type ReviewSession } from "./types";
+import { WorkflowError, type Purpose, type ReviewSession } from "@/lib/events/types";
 
 export const digest = (value: string) =>
   createHash("sha256").update(value).digest("hex");

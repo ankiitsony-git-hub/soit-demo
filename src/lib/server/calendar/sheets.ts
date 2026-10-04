@@ -1,5 +1,5 @@
-import { googleRequest } from "../events/sheets.server";
-import { validateEvents, type CalendarEvent } from "./events";
+import { googleRequest } from "../events/sheets";
+import { validateEvents, type CalendarEvent } from "@/lib/calendar/events";
 
 export const publishedEventHeaders = ["ID", "Title", "Description", "Category", "Start", "End", "Location", "Organizer", "Branch", "Semester", "Status", "Registration URL", "Published"];
 type Cell = string | number | boolean;

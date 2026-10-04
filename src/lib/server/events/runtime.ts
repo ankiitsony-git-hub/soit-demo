@@ -1,9 +1,9 @@
-import { eventConfig } from "./config.server";
-import { SheetStore, writeRequestSheet } from "./sheets.server";
-import { sendWorkflowEmail } from "./email.server";
-import { publishApprovedEvent } from "./publication.server";
-import { EventWorkflow } from "./workflow";
-import { sendUserEmail } from "../email";
+import { eventConfig } from "./config";
+import { SheetStore, writeRequestSheet } from "./sheets";
+import { sendWorkflowEmail } from "./email";
+import { publishApprovedEvent } from "./publication";
+import { EventWorkflow } from "@/lib/events/workflow";
+import { sendUserEmail } from "@/lib/email";
 
 export function eventRuntime() {
   const config = eventConfig();
@@ -23,4 +23,3 @@ export function eventRuntime() {
   });
   return { config, workflow };
 }
-

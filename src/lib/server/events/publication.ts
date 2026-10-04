@@ -1,7 +1,7 @@
-import type { RequestRecord } from "./types";
-import { requiredSetting } from "./config.server";
-import { eventFromApprovedRequest } from "../calendar/events";
-import { addPublishedEvent } from "../calendar/sheets.server";
+import type { RequestRecord } from "@/lib/events/types";
+import { requiredSetting } from "./config";
+import { eventFromApprovedRequest } from "@/lib/calendar/events";
+import { addPublishedEvent } from "../calendar/sheets";
 
 export async function publishApprovedEvent(record: RequestRecord): Promise<string> {
   if (record.status !== "Approved" || record.publication?.status !== "queued") {

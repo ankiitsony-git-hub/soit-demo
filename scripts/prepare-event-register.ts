@@ -1,8 +1,8 @@
 type SheetMetadata = { sheets: { properties: { sheetId: number; title: string; gridProperties: { rowCount: number; columnCount: number } } }[] };
 type SheetValues = { values?: (string | number | boolean)[][] };
 
-import { publishedEventHeaders } from '../src/lib/calendar/sheets.server';
-import { googleRequest, requestHeaders, auditHeaders } from '../src/lib/events/sheets.server';
+import { publishedEventHeaders } from '../src/lib/server/calendar/sheets';
+import { googleRequest, requestHeaders, auditHeaders } from '../src/lib/server/events/sheets';
 
 const sheet = process.env.EVENT_SPREADSHEET_ID;
 if (!sheet || !/^[a-zA-Z0-9_-]+$/.test(sheet)) throw new Error('Set EVENT_SPREADSHEET_ID to an existing spreadsheet shared with the service account as Editor.');

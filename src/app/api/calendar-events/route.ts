@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getCalendarFeed, CALENDAR_RETRY_SECONDS } from "@/lib/calendar/feed.server";
+import { getCalendarFeed, CALENDAR_RETRY_SECONDS } from "@/lib/server/calendar/feed";
 
 export const dynamic = "force-dynamic";
 const headers = { "Cache-Control": "no-store" };

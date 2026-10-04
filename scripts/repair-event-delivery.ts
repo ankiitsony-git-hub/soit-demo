@@ -1,6 +1,6 @@
 import type { RequestRecord } from '../src/lib/events/types';
-import { eventRuntime } from '../src/lib/events/runtime.server';
-import { SheetStore } from '../src/lib/events/sheets.server';
+import { eventRuntime } from '../src/lib/server/events/runtime';
+import { SheetStore } from '../src/lib/server/events/sheets';
 
 const { workflow, config } = eventRuntime();
 const id = process.argv[2];
