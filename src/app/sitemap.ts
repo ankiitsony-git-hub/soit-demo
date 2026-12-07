@@ -1,8 +1,16 @@
 import { MetadataRoute } from 'next'
+import { getAllNewsletterIssues } from '@/data/newsletter'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://soitrgpv.ac.in'
   const currentDate = new Date().toISOString()
+
+  const issuePages: MetadataRoute.Sitemap = getAllNewsletterIssues().map((issue) => ({
+    url: `${baseUrl}/newsletter/${issue.slug || issue.id}`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }))
 
   return [
     {
@@ -59,6 +67,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.7,
     },
+    {
+      url: `${baseUrl}/newsletter`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
+    ...issuePages,
     {
       url: `${baseUrl}/alumni-network`,
       lastModified: currentDate,

@@ -10,7 +10,10 @@
     "lint:fix": "eslint --fix",
     "events:prepare": "node --env-file=.env.local --import ./scripts/typescript-loader.ts scripts/prepare-event-register.ts",
     "events:repair": "node --env-file=.env.local --import ./scripts/typescript-loader.ts scripts/repair-event-delivery.ts",
-    "events:check": "node --env-file=.env.local --import ./scripts/typescript-loader.ts scripts/check-event-integration.ts"
+    "events:check": "node --env-file=.env.local --import ./scripts/typescript-loader.ts scripts/check-event-integration.ts",
+    "newsletter:init": "npx tsx --env-file=.env.local scripts/init-newsletter-sheet.ts",
+    "newsletter:test": "npx tsx scripts/test-newsletter-system.ts",
+    "newsletter:local-test": "npx tsx --env-file=.env.local scripts/test-local-campaign.ts"
   },
   "dependencies": {
     "@google-analytics/data": "^5.2.1",

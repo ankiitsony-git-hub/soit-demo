@@ -261,6 +261,15 @@ export default function Footer() {
                   News & Events
                 </Link>
                 <Link
+                  href="/newsletter"
+                  className="
+                    block text-sm font-medium text-gray-600 transition-colors
+                    hover:text-black
+                  "
+                >
+                  Newsletter
+                </Link>
+                <Link
                   href="/alumni-network"
                   className="
                     block text-sm font-medium text-gray-600 transition-colors

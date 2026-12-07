@@ -6,6 +6,7 @@ import About from "@components/About";
 import LeadershipMessage from "@components/LeadershipMessage";
 import Faculty from "@components/Faculty";
 import Research from "@components/Research";
+import { HomeNewsletterCta } from "@components/newsletter/NewsletterSections";
 // import Alumni from "@components/Alumni';
 import { setupFadeUpAnimations } from "@utils/animations";
 import {
@@ -48,6 +49,7 @@ export default function Home() {
       <LeadershipMessage {...directorMessageData} />
       <Faculty />
       <Research />
+      <HomeNewsletterCta />
     </>
   );
 }

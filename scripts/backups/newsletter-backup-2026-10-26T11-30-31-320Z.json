@@ -1,0 +1,2380 @@
+{
+  "Subscribers": {
+    "headers": [
+      "email",
+      "status",
+      "subscribed_at",
+      "unsubscribed_at",
+      "unsubscribe_token",
+      "consent_source",
+      "confirmed_at"
+    ],
+    "rows": [
+      {
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-17T07:00:52.776Z",
+        "unsubscribe_token": "2026-10-17T07:00:52.776Z",
+        "consent_source": "",
+        "confirmed_at": "5b554ab2f32ec50246f067c8fed017faf74b40c7c8b65306"
+      },
+      {
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-18T07:49:38.166Z",
+        "unsubscribe_token": "2026-10-18T07:49:38.166Z",
+        "consent_source": "",
+        "confirmed_at": "084c42f67817b810731bd8cc87e4ce042cebb083a6164bb0"
+      },
+      {
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-18T08:42:28.742Z",
+        "unsubscribe_token": "2026-10-18T08:42:28.742Z",
+        "consent_source": "",
+        "confirmed_at": "780e409484fc2292e9f5abff94bb7cbfa4946698c2752429"
+      },
+      {
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-18T08:43:27.017Z",
+        "unsubscribe_token": "2026-10-18T08:43:27.017Z",
+        "consent_source": "",
+        "confirmed_at": "c6f87cdad77b1452ed08482385e7f3838e01405e881d4768"
+      },
+      {
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-18T08:46:14.695Z",
+        "unsubscribe_token": "2026-10-18T08:46:14.695Z",
+        "consent_source": "",
+        "confirmed_at": "f8321f74c4cacc4ea3924810f358f156b9ff3963a92b4a91"
+      },
+      {
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-18T09:41:57.338Z",
+        "unsubscribe_token": "2026-10-18T09:41:57.338Z",
+        "consent_source": "",
+        "confirmed_at": "cf3dbbb413ab91d584460985760aa5d86054a895ace3c7be"
+      },
+      {
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-19T13:53:35.303Z",
+        "unsubscribe_token": "2026-10-19T13:53:35.303Z",
+        "consent_source": "",
+        "confirmed_at": "793c7a8ba45dcc26396559af2e11ade2ca2f1f8fd07efefb"
+      },
+      {
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-19T19:23:56.273Z",
+        "unsubscribe_token": "2026-10-19T19:23:56.273Z",
+        "consent_source": "",
+        "confirmed_at": "6934d2b028d147fe0afa70f2a48d4e1ea961be0780a73208"
+      },
+      {
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-19T19:25:26.622Z",
+        "unsubscribe_token": "2026-10-19T19:25:26.622Z",
+        "consent_source": "",
+        "confirmed_at": "61e34cd69b896731e904040217743a01df4847cb60885115"
+      },
+      {
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-19T19:27:21.714Z",
+        "unsubscribe_token": "2026-10-19T19:27:21.714Z",
+        "consent_source": "",
+        "confirmed_at": "b9185b389f0a462db4be7a0f0bc5fd3fe8b58d617e481d72"
+      },
+      {
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-19T19:31:39.714Z",
+        "unsubscribe_token": "2026-10-19T19:31:39.714Z",
+        "consent_source": "",
+        "confirmed_at": "f75449198ad1e94d2ab81cc9515aa95e9b4d7690cdce057e"
+      },
+      {
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-20T06:51:15.820Z",
+        "unsubscribe_token": "2026-10-20T06:51:15.820Z",
+        "consent_source": "",
+        "confirmed_at": "f72f9610a481c4829dd8679c8f6eeae9cf57d39f6ea3fb06"
+      },
+      {
+        "email": "d3893e85-9246-4690-89c5-fc26e6b02b7c",
+        "status": "test@example.com",
+        "subscribed_at": "active",
+        "unsubscribed_at": "2026-10-21T16:00:36.918Z",
+        "unsubscribe_token": "2026-10-21T16:00:36.918Z",
+        "consent_source": "",
+        "confirmed_at": "2be80015db47f30bde8652da1de3064583518a43994bc8fd"
+      }
+    ]
+  },
+  "EmailCampaigns": {
+    "headers": [
+      "campaign_id",
+      "issue_id",
+      "subject",
+      "status",
+      "recipient_count",
+      "sent_count",
+      "failed_count",
+      "send_now"
+    ],
+    "rows": [
+      {
+        "campaign_id": "camp_1792431750793_3a77b976",
+        "issue_id": "soit-demo-2026-04",
+        "subject": "completed",
+        "status": "2026-10-19T17:42:30.794Z",
+        "recipient_count": "2026-10-19T17:42:30.794Z",
+        "sent_count": "2026-10-19T17:44:50.357Z",
+        "failed_count": "2026-10-19T17:48:17.813Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "issue_id": "soit-monthly-2026-10",
+        "subject": "completed",
+        "status": "2026-10-20T05:00:41.991Z",
+        "recipient_count": "2026-10-20T05:00:41.991Z",
+        "sent_count": "2026-10-20T05:00:46.048Z",
+        "failed_count": "2026-10-20T05:01:42.690Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "issue_id": "soit-demo-2026-02",
+        "subject": "completed",
+        "status": "2026-10-20T05:40:19.410Z",
+        "recipient_count": "2026-10-20T05:40:19.410Z",
+        "sent_count": "2026-10-20T05:40:22.889Z",
+        "failed_count": "2026-10-20T05:41:17.862Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "issue_id": "soit-demo-2026-02",
+        "subject": "completed",
+        "status": "2026-10-20T06:52:27.856Z",
+        "recipient_count": "2026-10-20T06:52:27.856Z",
+        "sent_count": "2026-10-20T06:52:30.145Z",
+        "failed_count": "2026-10-20T06:53:26.165Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "issue_id": "soit-demo-2026-02",
+        "subject": "completed",
+        "status": "2026-10-20T10:05:11.665Z",
+        "recipient_count": "2026-10-20T10:05:11.665Z",
+        "sent_count": "2026-10-20T10:06:28.356Z",
+        "failed_count": "2026-10-20T10:07:21.885Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "issue_id": "soit-demo-2026-02",
+        "subject": "completed",
+        "status": "2026-10-20T10:26:04.454Z",
+        "recipient_count": "2026-10-20T10:26:04.454Z",
+        "sent_count": "2026-10-20T10:26:07.403Z",
+        "failed_count": "2026-10-20T10:27:01.718Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "issue_id": "soit-demo-2026-02",
+        "subject": "completed",
+        "status": "2026-10-20T10:31:10.656Z",
+        "recipient_count": "2026-10-20T10:31:10.656Z",
+        "sent_count": "2026-10-20T10:31:13.195Z",
+        "failed_count": "2026-10-20T10:32:04.479Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "issue_id": "soit-monthly-2026-10",
+        "subject": "completed",
+        "status": "2026-10-21T16:03:13.412Z",
+        "recipient_count": "2026-10-21T16:03:13.412Z",
+        "sent_count": "2026-10-21T16:03:15.418Z",
+        "failed_count": "2026-10-21T16:04:05.721Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "issue_id": "soit-monthly-2026-10",
+        "subject": "completed",
+        "status": "2026-10-21T16:06:46.776Z",
+        "recipient_count": "2026-10-21T16:06:46.776Z",
+        "sent_count": "2026-10-21T16:06:48.862Z",
+        "failed_count": "2026-10-21T16:07:39.041Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "issue_id": "soit-monthly-2026-10",
+        "subject": "completed",
+        "status": "2026-10-21T16:08:39.572Z",
+        "recipient_count": "2026-10-21T16:08:39.572Z",
+        "sent_count": "2026-10-21T16:08:44.533Z",
+        "failed_count": "2026-10-21T16:09:43.057Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "issue_id": "soit-monthly-2026-10",
+        "subject": "completed",
+        "status": "2026-10-21T16:15:31.737Z",
+        "recipient_count": "2026-10-21T16:15:31.737Z",
+        "sent_count": "2026-10-21T16:15:33.798Z",
+        "failed_count": "2026-10-21T16:16:22.245Z",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "issue_id": "soit-monthly-2026-05",
+        "subject": "failed",
+        "status": "2026-10-25T11:49:32.141Z",
+        "recipient_count": "2026-10-25T11:49:32.141Z",
+        "sent_count": "",
+        "failed_count": "",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "issue_id": "soit-monthly-2026-02",
+        "subject": "failed",
+        "status": "2026-10-25T11:54:40.232Z",
+        "recipient_count": "2026-10-25T11:54:40.232Z",
+        "sent_count": "",
+        "failed_count": "",
+        "send_now": "FALSE"
+      },
+      {
+        "campaign_id": "test_camp_1793014059555",
+        "issue_id": "soit-monthly-2026-10",
+        "subject": "Test Edition — SoIT RGPV Monthly",
+        "status": "failed",
+        "recipient_count": "0",
+        "sent_count": "0",
+        "failed_count": "0",
+        "send_now": "FALSE"
+      }
+    ]
+  },
+  "NewsletterDetails": {
+    "headers": [
+      "issue_id",
+      "section_1",
+      "section_2",
+      "section_3",
+      "section_4",
+      "section_5",
+      "section_6"
+    ],
+    "rows": [
+      {
+        "issue_id": "soit-monthly-2026-10",
+        "section_1": "## Student Innovation & Creative Engineering\n\nAspiring developers at SoIT continue to push technological boundaries with real-world prototypes addressing societal challenges.\n\nThis semester, undergraduate student teams showcased diverse software and hardware prototypes ranging from intelligent agricultural telemetry to automated campus navigation assistants.\n\nCollaborative peer sessions in the department's computing laboratories provided cross-disciplinary feedback, helping teams refine system architectures and user experience design before national competition submissions.\n\n* Over 18 student projects reviewed by departmental faculty panels\n* Inter-disciplinary teams bridging IoT sensor networks with cloud dashboards\n* Emphasis on test-driven development, modular services, and accessible design\n\n![Students presenting prototype solutions at AI Odyssey hackathon showcase](/assets/GalleryImages/ai-odyssey.jpeg)\n\n[RGPV Academic Portal](https://www.rgpv.ac.in)",
+        "section_2": "## Hands-on Technical Learning: AI & Full-Stack Systems\n\nStructured weekend peer bootcamps explored modern web application frameworks and machine learning deployment pipelines.\n\nHands-on technical modules led by student technical mentors focused on building responsive web services, version control practices, and containerized deployment fundamentals.\n\nParticipants walked through live demonstrations covering REST API design, edge caching, and evaluating inference speed across lightweight neural models.\n\n![SoIT Computing Laboratory with students engaged in coding sessions](/assets/GalleryImages/CBLab.jpeg)\n\n[AWS Cloud Architecture Center](https://aws.amazon.com/architecture)",
+        "section_3": "## Campus Activities & Student Club Forums\n\nTechnical clubs and cultural bodies organized interactive seminars, group debates, and community coding sessions.\n\nThe Persona Club and IEEE Student Chapter hosted oratory workshops and technology debates, preparing students for multidisciplinary collaborative environments.\n\nPeer mentors conducted mock group discussions to help final-year and pre-final-year students build communication confidence ahead of industry recruitment drives.\n\n![Students participating in La Casa De Discussion oratory forum](/assets/GalleryImages/la-casa.jpeg)",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-demo-2026-02",
+        "section_1": "## Creating Modern Web Applications\n\nUnderstand how frontend interfaces connect with backend services.\n\nFull-stack development brings together user interfaces, application logic, APIs, and data storage to create complete web experiences.\n\nA project-based learning approach helps students practise reusable components, input validation, responsive layouts, and maintainable code.\n\n* Build responsive pages\n* Design and test REST APIs\n* Use Git branches and pull requests\n* Deploy projects for public access\n\n![Developer workspace with a computer and code editor](https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200)\n\n[MDN Web Docs](https://developer.mozilla.org/)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-demo-2026-03",
+        "section_1": "## Learning Beyond the Classroom\n\nDiscover how student communities can support communication, teamwork, and practical learning.\n\nStudent clubs can create opportunities to exchange ideas, organize activities, and learn from peers with different interests and skills.\n\nTaking part in discussions, event planning, and collaborative projects can help students develop communication, leadership, and coordination skills.\n\n* Participate in student-led initiatives\n* Share skills and knowledge with peers\n* Practise teamwork and event coordination\n\n![Students gathered for a collaborative campus activity](https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=1200)\n\n[IEEE Students](https://students.ieee.org/)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-demo-2026-04",
+        "section_1": "## Turning Technical Skills into Opportunities\n\nBuild a strong foundation for internships, placements, and future career growth.\n\nA strong technical profile combines programming fundamentals, problem-solving ability, practical projects, and clear communication.\n\nStudents can prepare by documenting their projects, practising common interview problems, refining their resumes, and researching roles that match their skills.\n\n* Keep your resume concise and relevant\n* Practise DSA and technical interview questions\n* Document projects with clear GitHub READMEs\n* Track internship applications and deadlines\n\n![Professionals collaborating in a meeting](https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1200)\n\n[GitHub Skills](https://skills.github.com/)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-monthly-2026-05",
+        "section_1": "## Flagship Event: AI Odyssey 2026 Hackathon\n\nOver 200 participants collaborated over 36 hours to build generative AI tools and embedded analytics prototypes.\n\nAI Odyssey 2026 brought together students from across universities to solve challenging problems in computer vision, automated document comprehension, and regional language computing.\n\nDistinguished jury members praised the students' focus on low-latency inference and real-world deployment readiness.\n\n* 200+ active participants across 45 project teams\n* Top honors awarded to an offline-first rural health telemetry system\n* Mentorship provided by university alumni working at top tech firms\n\n![AI Odyssey 2026 hackathon participant teams](/assets/GalleryImages/ai-odyssey.jpeg)",
+        "section_2": "## AWS Cloud Deployment Workshop\n\nHands-on laboratory sessions led by the AWS Student Builder Group exploring serverless static website hosting and CI/CD automation.\n\nStudents configured Amazon S3 buckets, CloudFront distributions, and route policies to deliver secure, globally distributed web assets.\n\n![AWS Static Cloud Deployment hands-on workshop session](/assets/GalleryImages/aws-static-hosting.jpeg)",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-monthly-2026-04",
+        "section_1": "## Modernizing Student Portfolios with Cloud Infrastructures\n\nEngineering students deployed personal project portfolios using custom domain routing, SSL certificates, and optimized build bundles.\n\nDepartmental computer labs hosted interactive DevOps sessions where students explored continuous delivery pipelines, Git hooks, and infrastructure-as-code principles.\n\n![Cloud computing seminar at SoIT auditorium](/assets/GalleryImages/aws-cloud.jpeg)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-monthly-2026-02",
+        "section_1": "## La Casa De Discussion: Empowering Voices\n\nThe annual flagship debate initiative challenged participants with topics spanning ethical AI, technological sovereignty, and digital privacy.\n\nStudents demonstrated poise, analytical reasoning, and structured rebuttals in front of a multidisciplinary panel of judges.\n\n![Students engaging in structured debates during La Casa forum](/assets/GalleryImages/la-casa.jpeg)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-monthly-2025-12",
+        "section_1": "## Cross-Disciplinary Ideas at Vichaar Sangam\n\nFaculty and student delegates convened to celebrate academic research, technical innovations, and creative arts.\n\nInteractive seminars highlighted the impact of emerging machine learning models on engineering education, open access research, and digital privacy standards.\n\n![Vichaar Sangam inaugural ceremony](/assets/GalleryImages/VichaarSangam.jpeg)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-monthly-2025-09",
+        "section_1": "## Smart India Hackathon Internal Evaluations\n\nOver thirty multi-disciplinary student teams submitted software and hardware solutions to Ministry problem statements.\n\nInternal scrutiny rounds evaluated problem statement alignment, architectural soundness, code maintainability, and societal impact.\n\n![SIH 2025 student presentation teams](/assets/GalleryImages/sih-25.jpeg)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-monthly-2025-08",
+        "section_1": "## Orientation Week for Incoming Engineering Cohorts\n\nFaculty heads and senior mentors guided new entrants through departmental facilities, code of conduct, and club participation.\n\nSenior student leaders guided freshers through campus laboratories, digital libraries, and co-curricular technical clubs, setting expectations for academic excellence.\n\n![RGPV Campus Main Academic Building](/assets/GalleryImages/MainBuilding.jpeg)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-monthly-2024-12",
+        "section_1": "## Alumni Mentors Guide Next-Gen Engineers\n\nGraduates from previous batches visited campus to conduct breakout mentoring sessions and review student portfolio repos.\n\nAlumni engineers currently working at leading technology companies shared insights into technical interview strategies, open-source portfolio development, and graduate studies.\n\n![Alumni homecoming gathering](/assets/GalleryImages/alumni-meet.jpeg)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-monthly-2024-10",
+        "section_1": "## Advancing Computing with IEEE Student Chapter\n\nCommemorating IEEE Day with keynote lectures, research symposiums, and student poster presentations.\n\nFaculty researchers and student authors presented initial findings on distributed data security, sustainable green computing, and machine learning optimizations.\n\n![IEEE Day celebration at SoIT auditorium](/assets/GalleryImages/IEEE-day.jpeg)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      },
+      {
+        "issue_id": "soit-monthly-2024-06",
+        "section_1": "## Placement Season Highlights & Industry Recruitment\n\nDepartmental training and placement cells coordinated on-campus recruiter drives and aptitude preparatory series.\n\nStudents secured software engineering, analyst, and cloud associate roles across prominent technology organizations, highlighting the rigour of SoIT curricula.\n\n![Recruitment drive proceedings on RGPV campus](/assets/GalleryImages/TCSDrive.jpeg)",
+        "section_2": "",
+        "section_3": "",
+        "section_4": "",
+        "section_5": "",
+        "section_6": ""
+      }
+    ]
+  },
+  "CampaignRecipients": {
+    "headers": [
+      "campaign_id",
+      "email",
+      "status",
+      "sent_at",
+      "last_error"
+    ],
+    "rows": [
+      {
+        "campaign_id": "camp_1792431750793_3a77b976",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792431750793_3a77b976",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792431750793_3a77b976",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792431750793_3a77b976",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792431750793_3a77b976",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792431750793_3a77b976",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792431750793_3a77b976",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792472441991_0dd1385f",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792474819410_51efd638",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792479147855_dde4b3cc",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792490711545_4994e560",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792491964453_3d2825c4",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792492270656_cfb8679c",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598593411_86ed8925",
+        "email": "d3893e85-9246-4690-89c5-fc26e6b02b7c",
+        "status": "test@example.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598806776_99951ee8",
+        "email": "d3893e85-9246-4690-89c5-fc26e6b02b7c",
+        "status": "test@example.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792598919571_0e1b2053",
+        "email": "d3893e85-9246-4690-89c5-fc26e6b02b7c",
+        "status": "test@example.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792599331736_d52ae7a2",
+        "email": "d3893e85-9246-4690-89c5-fc26e6b02b7c",
+        "status": "test@example.com",
+        "sent_at": "sent",
+        "last_error": "1"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792928972104_bbe7dfaf",
+        "email": "d3893e85-9246-4690-89c5-fc26e6b02b7c",
+        "status": "test@example.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "d10c4359-4db0-4e9e-9765-6c5d6e53cb29",
+        "status": "cosine176@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "bb0d48f3-674d-4b47-8ffe-03fd7aecb4fa",
+        "status": "ankiitsony02@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "1cdb0713-bffd-4689-b85e-f27661f22481",
+        "status": "ankiitsony1@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "25522790-8eec-4e17-9c9a-4a6cda99a7f2",
+        "status": "nikhikstudystuff@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "675bb824-ca95-493a-ac70-88635b0036fa",
+        "status": "nikhilstudystuff@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "70e41039-658e-41d4-8ef2-a2fead55fd15",
+        "status": "ankiitsony@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "e45b5b18-9d75-4993-b9c9-7d4c6a94da76",
+        "status": "mastikhormafiahai@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "db212567-86f1-493d-97ab-288664c8f70e",
+        "status": "perf-check@rgpv.ac.in",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "8a77d0b7-c304-43f9-a224-806cd19a6cd4",
+        "status": "fast-test@rgpv.ac.in",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "d0602da6-3a21-4f89-a412-b35592f840c8",
+        "status": "speed-test@rgpv.ac.in",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "d5a7d69d-7dd5-468d-9ae7-945595e131f6",
+        "status": "ankiitson02@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "fc0994b4-8d8b-459d-a5e5-c7f78e1dda3d",
+        "status": "test@gmail.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      },
+      {
+        "campaign_id": "camp_1792929280231_d7a40897",
+        "email": "d3893e85-9246-4690-89c5-fc26e6b02b7c",
+        "status": "test@example.com",
+        "sent_at": "pending",
+        "last_error": "0"
+      }
+    ]
+  },
+  "NewsletterIssues": {
+    "headers": [
+      "issue_id",
+      "date",
+      "title",
+      "category",
+      "summary",
+      "cover_image",
+      "read_time",
+      "status"
+    ],
+    "rows": [
+      {
+        "issue_id": "soit-monthly-2026-05",
+        "date": "SoIT Monthly — Sample Issue",
+        "title": "soit-monthly-2026-05",
+        "category": "May",
+        "summary": "2026",
+        "cover_image": "Explore highlights from AI Odyssey 2026, hands-on AWS S3 cloud hosting workshops, national hackathon preparations, and student innovations.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2026-05",
+        "status": "Campus News"
+      },
+      {
+        "issue_id": "soit-monthly-2026-04",
+        "date": "Innovations in Cloud Computing & DevOps",
+        "title": "soit-monthly-2026-04",
+        "category": "April",
+        "summary": "2026",
+        "cover_image": "A recap of cloud workshops, portfolio hosting sessions, and cloud architecture learning.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2026-04",
+        "status": "Events & Activities"
+      },
+      {
+        "issue_id": "soit-monthly-2026-02",
+        "date": "Fostering Student Oratory & Debate",
+        "title": "soit-monthly-2026-02",
+        "category": "February",
+        "summary": "2026",
+        "cover_image": "A look at student oratory, communication forums, critical thinking, and interview confidence.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2026-02",
+        "status": "Student Achievements"
+      },
+      {
+        "issue_id": "soit-demo-2026-04",
+        "date": "Career Launchpad — Skills, Internships & Placements",
+        "title": "soit-demo-2026-04",
+        "category": "July",
+        "summary": "2026",
+        "cover_image": "Prepare for your next opportunity with practical guidance on resumes, technical interviews, internships, portfolios, and professional growth.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-demo-2026-04",
+        "status": "Career Development"
+      },
+      {
+        "issue_id": "soit-monthly-2026-10",
+        "date": "SoIT Monthly — October 2026",
+        "title": "soit-monthly-2026-10",
+        "category": "October",
+        "summary": "2026",
+        "cover_image": "Discover the latest happenings at the School of Information Technology, RGPV Bhopal, featuring student innovation, technical learning, campus activities, and career opportunities.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2026-10",
+        "status": "Campus News"
+      },
+      {
+        "issue_id": "soit-monthly-2025-12",
+        "date": "Vichaar Sangam 2.0 & Winter Colloquium",
+        "title": "soit-monthly-2025-12",
+        "category": "December",
+        "summary": "2025",
+        "cover_image": "A sample recap of an inter-college gathering celebrating creative ideas, engineering talent, and academic enthusiasm.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2025-12",
+        "status": "Events & Activities"
+      },
+      {
+        "issue_id": "soit-monthly-2025-09",
+        "date": "Smart India Hackathon 2025 Campus Edition",
+        "title": "soit-monthly-2025-09",
+        "category": "September",
+        "summary": "2025",
+        "cover_image": "A sample issue highlighting student teams exploring engineering solutions for connectivity and governance.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2025-09",
+        "status": "Research & Innovation"
+      },
+      {
+        "issue_id": "soit-monthly-2025-08",
+        "date": "Deekshaarambha 2025: Welcoming the New Batch",
+        "title": "soit-monthly-2025-08",
+        "category": "August",
+        "summary": "2025",
+        "cover_image": "A sample recap of an induction programme introducing new students to academic departments, labs, clubs, and campus life.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2025-08",
+        "status": "Campus News"
+      },
+      {
+        "issue_id": "soit-monthly-2024-12",
+        "date": "Alumni Homecoming & Mentorship Connect",
+        "title": "soit-monthly-2024-12",
+        "category": "December",
+        "summary": "2024",
+        "cover_image": "A sample issue about alumni sharing career guidance with current students.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2024-12",
+        "status": "Alumni"
+      },
+      {
+        "issue_id": "soit-monthly-2024-10",
+        "date": "IEEE Day Celebrations & Technical Paper Presentations",
+        "title": "soit-monthly-2024-10",
+        "category": "October",
+        "summary": "2024",
+        "cover_image": "A sample issue about student research presentations in technology and sustainable computing.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2024-10",
+        "status": "Research & Innovation"
+      },
+      {
+        "issue_id": "soit-monthly-2024-06",
+        "date": "Annual Placement & Career Milestones",
+        "title": "soit-monthly-2024-06",
+        "category": "June",
+        "summary": "2024",
+        "cover_image": "A sample issue covering recruiter visits, career preparation, and placement experiences.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-monthly-2024-06",
+        "status": "Placements & Careers"
+      },
+      {
+        "issue_id": "soit-demo-2026-03",
+        "date": "Campus Connect — Clubs, Events & Collaboration",
+        "title": "soit-demo-2026-03",
+        "category": "August",
+        "summary": "2026",
+        "cover_image": "Explore student clubs, peer learning, technical discussions, and campus events that encourage collaboration and personal growth.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-demo-2026-03",
+        "status": "Campus News"
+      },
+      {
+        "issue_id": "soit-demo-2026-02",
+        "date": "Full-Stack Development — From Code to Cloud",
+        "title": "soit-demo-2026-02",
+        "category": "September",
+        "summary": "2026",
+        "cover_image": "Explore frontend development, backend APIs, database integration, version control, and deploying modern web applications.",
+        "read_time": "https://soitrgpv.ac.in/newsletter/soit-demo-2026-02",
+        "status": "Technical Learning"
+      }
+    ]
+  },
+  "ActivityLog": {
+    "headers": [
+      "timestamp",
+      "action",
+      "details",
+      "status",
+      "event_id",
+      "actor",
+      "entity_type",
+      "entity_id"
+    ],
+    "rows": [
+      {
+        "timestamp": "2026-10-17T07:00:53.336Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber cosine176@gmail.com registered from newsletter_page.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-17T07:03:15.491Z",
+        "action": "Sheet Initialized",
+        "details": "Automated setup created 5 tabs and verified schema for SoIT Newsletter System.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T07:49:39.292Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber ankiitsony02@gmail.com registered from newsletter_page.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:33:16.925Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber ankitsony.share+newslettertest@gmail.com registered from e2e_test_suite.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:33:22.718Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to ankitsony.share+newslettertest@gmail.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:33:26.519Z",
+        "action": "Duplicate Subscription",
+        "details": "Email ankitsony.share+newslettertest@gmail.com is already actively subscribed.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:33:31.076Z",
+        "action": "Subscriber Unsubscribed",
+        "details": "Subscriber with email ankitsony.share+newslettertest@gmail.com successfully opted out.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:33:34.296Z",
+        "action": "Subscription Reactivated",
+        "details": "Email ankitsony.share+newslettertest@gmail.com reactivated their subscription.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:33:37.832Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to ankitsony.share+newslettertest@gmail.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:41:11.839Z",
+        "action": "Duplicate Subscription",
+        "details": "Email ankiitsony02@gmail.com is already actively subscribed.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:42:29.775Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber ankiitsony1@gmail.com registered from newsletter_page.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:42:34.760Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to ankiitsony1@gmail.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:43:27.874Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber nikhikstudystuff@gmail.com registered from newsletter_page.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:43:32.919Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to nikhikstudystuff@gmail.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:46:15.492Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber nikhilstudystuff@gmail.com registered from newsletter_page.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T08:46:19.844Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to nikhilstudystuff@gmail.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T09:41:57.975Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber ankiitsony@gmail.com registered from newsletter_page.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T09:42:04.923Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to ankiitsony@gmail.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-18T09:56:57.131Z",
+        "action": "Duplicate Subscription",
+        "details": "Email ankiitsony@gmail.com is already actively subscribed.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T13:53:35.969Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber mastikhormafiahai@gmail.com registered from newsletter_page.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T13:53:40.775Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to mastikhormafiahai@gmail.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T17:21:32.950Z",
+        "action": "Issues Catalog Synced",
+        "details": "Synchronized catalog: 8 new issue(s) inserted, 3 issue(s) updated in NewsletterIssues.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T17:42:32.126Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792431750793_3a77b976 queued for issue 'Career Launchpad — Skills, Internships & Placements' with 7  recipients by faculty_editor.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T17:45:13.602Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792431750793_3a77b976 batch: 5 sent, 0 failed, 0 skipped. Unfinished: 2.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T17:48:18.386Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792431750793_3a77b976 batch: 2 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T18:22:08.609Z",
+        "action": "Duplicate Subscription",
+        "details": "Email ankiitsony@gmail.com is already actively subscribed.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:23:56.898Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber perf-check@rgpv.ac.in registered from website.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:24:04.670Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to perf-check@rgpv.ac.in.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:25:27.148Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber fast-test@rgpv.ac.in registered from website.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:25:33.155Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to fast-test@rgpv.ac.in.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:27:22.632Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber speed-test@rgpv.ac.in registered from website.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:27:30.286Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to speed-test@rgpv.ac.in.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:27:35.816Z",
+        "action": "Duplicate Subscription",
+        "details": "Email speed-test@rgpv.ac.in is already actively subscribed.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:29:16.960Z",
+        "action": "Duplicate Subscription",
+        "details": "Email ankiitsony@gmail.com is already actively subscribed.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:31:40.236Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber ankiitson02@gmail.com registered from newsletter_page.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-19T19:31:42.426Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to ankiitson02@gmail.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T05:00:30.628Z",
+        "action": "Issues Catalog Synced",
+        "details": "Synchronized catalog: 1 new issue(s) inserted, 0 issue(s) updated in NewsletterIssues.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T05:00:44.085Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792472441991_0dd1385f queued for issue 'SoIT Monthly — October 2026' with 11  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T05:01:43.435Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792472441991_0dd1385f batch: 11 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T05:40:11.511Z",
+        "action": "Issues Catalog Synced",
+        "details": "Synchronized catalog: 1 new issue(s) inserted, 0 issue(s) updated in NewsletterIssues.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T05:40:20.793Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792474819410_51efd638 queued for issue 'Full-Stack Development — From Code to Cloud' with 11  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T05:41:18.670Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792474819410_51efd638 batch: 11 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T06:50:49.276Z",
+        "action": "Duplicate Subscription",
+        "details": "Email ankiitsony@gmail.com is already actively subscribed.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T06:51:16.823Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber test@gmail.com registered from newsletter_page.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T06:51:21.354Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to test@gmail.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T06:52:29.099Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792479147855_dde4b3cc queued for issue 'Full-Stack Development — From Code to Cloud' with 12  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T06:53:26.923Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792479147855_dde4b3cc batch: 12 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T10:06:00.919Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792490711545_4994e560 queued for issue 'Full-Stack Development — From Code to Cloud' with 12  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T10:07:22.492Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792490711545_4994e560 batch: 12 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T10:26:06.029Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792491964453_3d2825c4 queued for issue 'Full-Stack Development — From Code to Cloud' with 12  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T10:27:02.274Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792491964453_3d2825c4 batch: 12 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T10:31:12.078Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792492270656_cfb8679c queued for issue 'Full-Stack Development — From Code to Cloud' with 12  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-20T10:32:05.089Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792492270656_cfb8679c batch: 12 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:00:37.790Z",
+        "action": "New Subscriber Added",
+        "details": "New subscriber test@example.com registered from website.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:00:44.175Z",
+        "action": "Welcome Email Sent",
+        "details": "Confirmation welcome email dispatched to test@example.com.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:03:14.481Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792598593411_86ed8925 queued for issue 'SoIT Monthly — October 2026' with 13  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:04:06.215Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792598593411_86ed8925 batch: 13 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:06:47.721Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792598806776_99951ee8 queued for issue 'SoIT Monthly — October 2026' with 13  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:07:39.557Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792598806776_99951ee8 batch: 13 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:08:41.584Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792598919571_0e1b2053 queued for issue 'SoIT Monthly — October 2026' with 13  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:09:43.529Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792598919571_0e1b2053 batch: 13 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:12:18.327Z",
+        "action": "Duplicate Subscription",
+        "details": "Email ankiitsony@gmail.com is already actively subscribed.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:13:47.975Z",
+        "action": "Duplicate Subscription",
+        "details": "Email ankiitsony@gmail.com is already actively subscribed.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:15:32.719Z",
+        "action": "Campaign Queued",
+        "details": "Campaign camp_1792599331736_d52ae7a2 queued for issue 'SoIT Monthly — October 2026' with 13  recipients by auto_broadcaster.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-21T16:16:22.811Z",
+        "action": "Batch Processed",
+        "details": "Campaign camp_1792599331736_d52ae7a2 batch: 13 sent, 0 failed, 0 skipped. Unfinished: 0.",
+        "status": "info",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-25T07:26:10.674Z",
+        "action": "Sheet Initialized",
+        "details": "Automated setup created 5 tabs and verified schema for SoIT Newsletter System.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-25T08:40:48.108Z",
+        "action": "Sheet Initialized",
+        "details": "Automated setup created 5 tabs and verified schema for SoIT Newsletter System.",
+        "status": "success",
+        "event_id": "",
+        "actor": "",
+        "entity_type": "",
+        "entity_id": ""
+      },
+      {
+        "timestamp": "2026-10-25T08:56:36.055Z",
+        "action": "Schema Verification & Backup",
+        "details": "Verified 5 canonical tabs, created pre-migration backup, and ensured schema integrity.",
+        "status": "success",
+        "event_id": "evt_1792918596055",
+        "actor": "soit-newsletter-service@tokyo-country-511716-i6.iam.gserviceaccount.com",
+        "entity_type": "Spreadsheet",
+        "entity_id": "1mlja27OHky4yTFf7c3SInIW_zCNuF4t0tiscbyZzgy4"
+      },
+      {
+        "timestamp": "2026-10-25T09:23:25.951Z",
+        "action": "Schema Verification & Backup",
+        "details": "Verified 5 canonical tabs, created pre-migration backup, and ensured schema integrity.",
+        "status": "success",
+        "event_id": "evt_1792920205951",
+        "actor": "soit-newsletter-service@tokyo-country-511716-i6.iam.gserviceaccount.com",
+        "entity_type": "Spreadsheet",
+        "entity_id": "1mlja27OHky4yTFf7c3SInIW_zCNuF4t0tiscbyZzgy4"
+      },
+      {
+        "timestamp": "2026-10-25T11:49:34.590Z",
+        "action": "Campaign Approved & Queued",
+        "details": "Campaign camp_1792928972104_bbe7dfaf approved by ankitsony.share@gmail.com for issue 'SoIT Monthly — Sample Issue' (Version v_e998973418613547). Recipients: 13.",
+        "status": "success",
+        "event_id": "evt_1792928974590_f1ca65",
+        "actor": "ankitsony.share@gmail.com",
+        "entity_type": "Campaign",
+        "entity_id": "camp_1792928972104_bbe7dfaf"
+      },
+      {
+        "timestamp": "2026-10-25T11:54:42.513Z",
+        "action": "Campaign Approved & Queued",
+        "details": "Campaign camp_1792929280231_d7a40897 approved by ankitsony.share@gmail.com for issue 'Fostering Student Oratory & Debate' (Version v_6bd2d668d4013312). Recipients: 13.",
+        "status": "success",
+        "event_id": "evt_1792929282512_7d1972",
+        "actor": "ankitsony.share@gmail.com",
+        "entity_type": "Campaign",
+        "entity_id": "camp_1792929280231_d7a40897"
+      }
+    ]
+  }
+}

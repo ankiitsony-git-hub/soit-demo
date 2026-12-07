@@ -156,6 +156,7 @@ export default function MagazineFlipbook({
         const loadingTask = pdfjsLib.getDocument({
           data: new Uint8Array(arrayBuffer),
           cMapPacked: true,
+          // @ts-expect-error isEvalSupported was removed in newer pdfjs-dist type definitions
           isEvalSupported: false,
         });
 
